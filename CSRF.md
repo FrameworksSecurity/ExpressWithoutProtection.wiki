@@ -1,4 +1,4 @@
-_In this section, you will learn how to make an unauthorized POST petition from any external web pages, programs, or mobile apps to this application (MVCBlogExpress)._
+_In this section, you will learn how to forbid any external web pages, programs, or mobile apps to make an unauthorized POST petition to this web application (MVCBlogExpress)._
 
 ## Execution
 
@@ -51,7 +51,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/MkgDy4S"><img src="https://i.ibb.co/VYLW0Z9/express7.png" alt="express7" border="0"></a>
 
-7. You'll see a status code "200:OK", Which means the HTTP request was accepted
+7. You'll see a status code "403:Forbidden", which means the HTTP request was not accepted
 
 <a href="https://ibb.co/JtG164D"><img src="https://i.ibb.co/yPZ9v1H/express8.png" alt="express8" border="0"></a>
 
@@ -61,7 +61,7 @@ _In the previous section, you added a post successfully but it's necessary to ch
 
 <a href="https://ibb.co/KW8CR2H"><img src="https://i.ibb.co/2dpXmvB/pruebahacked.jpg" alt="pruebahacked" border="0"></a>
 
-_As you can see, the data was saved, which indicates you were able to send information through an external app besides the application's form, which means there's a CSRF vulnerability because you were not supposed to do it._
+**_Now you can see the data wasn't from the external app, which indicates the application is protected against CSRF Attacks._**
 
 2. Go to http://127.0.0.1/phpmyadmin/ (If the session was closed by inactivity, just log in again by writing in username **_root_** and clicking on "Go").
 
@@ -73,10 +73,10 @@ _2c. Click on "**posts.**"_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F8VbXG9/express2.png" alt="express2" border="0"></a>
 
-<a href="https://ibb.co/fGWF18F"><img src="https://i.ibb.co/x8bLCmL/pruebahacked2.jpg" alt="pruebahacked2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/1XGv3zS/nocsrf3.jpg" alt="nocsrf3" border="0"></a>
+
+**_With this project, you avoided that unknown or unauthorized programs could make a POST petition to the application._**
 
 **_Now you can see the data added from the external app, which indicates there's a CSRF vulnerability._**
 
 ## CSRF Vulnerability 
-
-Usually, ExpressJS doesn't protect against CSRF attacks, therefore you need to install specialized libraries, for example, **"csurf"**, if you want to check the CSRF protection, go to 
