@@ -79,4 +79,4 @@ _2c. Click on "**posts.**"_
 
 ## CSRF Vulnerability 
 
-ExpressJS doesn't use to come with automatical protection against CSRF attacks, so you need to install specialized libraries, for example, **"csurf"**, see the protection, go to **[CSRF Protection ExpressJS](https://github.com/FrameworksSecurity/ExpressWithProtection/wiki/CSRF)**
+ExpressJS doesn't use to come with automatical protection against CSRF attacks, so you need to install specialized libraries, for example, **"csurf"**, if you want to see the protection, go to **[CSRF Protection ExpressJS](https://github.com/FrameworksSecurity/ExpressWithProtection/wiki/CSRF)**
